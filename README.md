@@ -25,6 +25,15 @@ I made a wishlist site for my family so we don't end up buying each other the sa
 
 `Python` `SQLite` `JavaScript` `Linux`
 
+### 🗺️ Marathon companion site
+I built a companion site for the game Marathon. It started as a checklist for tracking which schemas I had extracted, and I kept adding to it. It now has interactive maps with shared markers, a loadout builder with live stats, a story guide and a changelog that updates from Bungie's news.
+
+<img src="images/marathon-maps.png" width="80%" alt="Interactive map of Outpost with filters and markers">
+
+<sub>Map art © Bungie. Some markers adapted from <a href="https://tauceti.gg/maps">TauCeti.gg</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</sub>
+
+`Python` `SQLite` `JavaScript` `Linux`
+
 ### 🔌 [govee2mqtt custom build](https://github.com/JacobBratcher/govee2mqtt-pr650)
 Govee's API started rejecting the released version of govee2mqtt, which connects my Govee lights to Home Assistant. I put together a patched Docker build and packaged it as a Home Assistant add-on to keep them working.
 
