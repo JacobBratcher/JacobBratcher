@@ -1,6 +1,6 @@
 # Hi, I'm Jacob 👋
 
-I like building things that fix small problems around my house, and then I keep improving them. Most of my projects run on a home server that I set up and maintain myself.
+I build and maintain smart home and web projects, and I host them on my own home server. I work mostly with Home Assistant, Python and JavaScript, and I look for ways to automate things we'd otherwise be doing by hand.
 
 📍 Louisville, KY
 
@@ -13,6 +13,10 @@ I built my smart home on Home Assistant, and it has about 140 automations along 
   <img src="images/active-room.png" height="440" alt="Dashboard showing the controls for the room I'm in">
   <img src="images/rooms.png" height="440" alt="First floor rooms with temperatures and lights">
 </p>
+<p>
+  <img src="images/climate.png" width="52%" alt="Thermostat controls with temperature and humidity">
+  <img src="images/printer.png" width="44.7%" alt="3D printer status card">
+</p>
 
 **[Read more about it →](https://github.com/JacobBratcher/smart-home)**
 
@@ -21,16 +25,21 @@ I built my smart home on Home Assistant, and it has about 140 automations along 
 ### 🎁 Family wishlist
 I made a wishlist site for my family so we don't end up buying each other the same gift. You can claim something on a person's list, and they can't see that it's been claimed. I also set it up to pull in the price and picture from a product link and refresh them every day.
 
-<img src="images/wishlist-demo.png" width="80%" alt="Wishlist site with sample gifts">
+<img src="images/wishlist.png" width="97%" alt="My list on the wishlist site">
+<img src="images/wishlist-add.png" width="45%" alt="Form for adding a gift to the list">
 
 `Python` `SQLite` `JavaScript` `Linux`
 
 ### 🗺️ Marathon companion site
 I built a companion site for the game Marathon. It started as a checklist for tracking which schemas I had extracted, and I kept adding to it. It now has interactive maps with shared markers, a loadout builder with live stats, a story guide and a changelog that updates from Bungie's news.
 
-<img src="images/marathon-maps.png" width="80%" alt="Interactive map of Outpost with filters and markers">
+<img src="images/marathon-maps.png" width="97%" alt="Interactive map of Outpost with filters and markers">
+<p>
+  <img src="images/marathon-builder.png" width="48%" alt="Loadout builder with runner, gear and stats">
+  <img src="images/marathon-schemas.png" width="48%" alt="Schema tracker with progress for each section">
+</p>
 
-<sub>Map art © Bungie. Some markers adapted from <a href="https://tauceti.gg/maps">TauCeti.gg</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</sub>
+<sub>Game art © Bungie. Some markers adapted from <a href="https://tauceti.gg/maps">TauCeti.gg</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>).</sub>
 
 `Python` `SQLite` `JavaScript` `Linux`
 
